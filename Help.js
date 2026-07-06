@@ -141,7 +141,10 @@
         do while(condition) {
             // código a ser executado
         }
-   
 
+    for of -> Estrutura de repetição para iterar sobre elementos de um array
+        for(const element of array) {
+            // código a ser executado
+        }
 
 */
