@@ -133,6 +133,18 @@
             // código a ser executado
         }
 
+    for of -> Estrutura de repetição para iterar sobre elementos de um array
+        for(const element of array) {
+            // código a ser executado
+        }
+    for in -> Estrutura de repetição para iterar sobre propriedades de um objeto
+        for(const property in object) {
+            // código a ser executado
+        }
+    forEach -> Estrutura de repetição para iterar sobre elementos de um array
+        array.forEach(function(element) {
+            // código a ser executado
+        });
     while -> Estrutura de repetição com condição
         while(condition) {
             // código a ser executado
@@ -141,10 +153,10 @@
         do while(condition) {
             // código a ser executado
         }
-
-    for of -> Estrutura de repetição para iterar sobre elementos de um array
-        for(const element of array) {
+    function -> Estrutura de repetição com condição, executa pelo menos uma vez
+        function repeat() {
             // código a ser executado
+            repeat();
         }
-
+    
 */
